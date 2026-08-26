@@ -78,6 +78,7 @@ jobs:
       && github.event_name == 'pull_request'
     permissions:
       issues: write
+      pull-requests: write
     steps:
       - uses: peter-evans/find-comment@3eae4d37986fb5a8592848f6a574fdf654e61f9e # v3.1.0
         id: fc
@@ -321,6 +322,7 @@ jobs:
     permissions:
       contents: write
       issues: write
+      pull-requests: write
     env:
       FORCE_COLOR: 1
     steps:
